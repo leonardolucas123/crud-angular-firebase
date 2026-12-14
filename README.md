@@ -1,27 +1,27 @@
-# CrudAngularFirebase
+# crud-angular-firebase
 
-This project was generated with [Angular CLI](https://github.com/angular/angular-cli) version 15.0.4.
+Projeto de estudo de uma aplicação CRUD (criar, ler, atualizar e excluir registros) desenvolvida com Angular e Firebase.
 
-## Development server
+## Tecnologias
 
-Run `ng serve` for a dev server. Navigate to `http://localhost:4200/`. The application will automatically reload if you change any of the source files.
+- Angular 15 (Angular CLI 15.0.4)
+- TypeScript
+- HTML e CSS
+- Firebase
 
-## Code scaffolding
+## Como rodar
 
-Run `ng generate component component-name` to generate a new component. You can also use `ng generate directive|pipe|service|class|guard|interface|enum|module`.
+Pré-requisitos: Node.js e Angular CLI instalados.
 
-## Build
+```bash
+npm install
+ng serve
+```
 
-Run `ng build` to build the project. The build artifacts will be stored in the `dist/` directory.
+Depois, acesse `http://localhost:4200/` no navegador. Para gerar a versão de produção, use `ng build` (os arquivos são gerados na pasta `dist/`).
 
-## Running unit tests
+## O que aprendi
 
-Run `ng test` to execute the unit tests via [Karma](https://karma-runner.github.io).
-
-## Running end-to-end tests
-
-Run `ng e2e` to execute the end-to-end tests via a platform of your choice. To use this command, you need to first add a package that implements end-to-end testing capabilities.
-
-## Further help
-
-To get more help on the Angular CLI use `ng help` or go check out the [Angular CLI Overview and Command Reference](https://angular.io/cli) page.
+- Estrutura de um projeto Angular gerado pelo Angular CLI (componentes, módulos e rotas)
+- Operações de CRUD no front-end
+- Integração de uma aplicação Angular com o Firebase
